@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "text": "Где мой заказ? Уже час жду.",
+    "category": "Order",
+    "sentiment": "negative",
+    "urgency": "high",
+    "confidence": 0.95,
+    "error": null
+  },
+  {
+    "id": 2,
+    "text": "Приложение не работает после обновления, экран белый.",
+    "category": "Tech",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "confidence": 0.9,
+    "error": null
+  },
+  {
+    "id": 3,
+    "text": "Хочу вернуть деньги за последний заказ.",
+    "category": "Billing",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "confidence": 0.95,
+    "error": null
+  },
+  {
+    "id": 4,
+    "text": "Спасибо! Всё приехало быстро, очень вкусно.",
+    "category": "Order",
+    "sentiment": "positive",
+    "urgency": "low",
+    "confidence": 0.98,
+    "error": null
+  },
+  {
+    "id": 5,
+    "text": "Не приходит смс с кодом подтверждения, не могу войти.",
+    "category": "Tech",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "confidence": 0.95,
+    "error": null
+  },
+  {
+    "id": 6,
+    "text": "Подскажите, есть ли доставка в район Химки?",
+    "category": "Order",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "confidence": 0.95,
+    "error": null
+  },
+  {
+    "id": 7,
+    "text": "Оплатил, но заказ не появился. Это баг?",
+    "category": null,
+    "sentiment": null,
+    "urgency": null,
+    "confidence": null,
+    "error": "Gemini request failed after 3 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash\\nPlease retry in 9.101596428s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '5'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '9s'}]}}"
+  }
+]
